@@ -1,6 +1,6 @@
 Welcome to the eddies-R2 wiki!
 
-Eddy detection algorithm that uses netCDF data for the PIE017 at ISAE-SUPAERO.
+This is an eddy detection algorithm that uses netCDF data for the PIE017 at ISAE-SUPAERO.
 
 This is an eddy detection python open code to be used in research and student projects. It uses a simple method to detect eddies using oceanic currents data by: 
 - Calculating the Okubo-Weiss parameter and the local minima to find candidate eddies.
